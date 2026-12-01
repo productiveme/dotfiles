@@ -28,6 +28,10 @@ tags.*
 .config/opencode/agent/
 .config/opencode/plugins/
 .config/opencode/skills/alph-e
+.config/opencode/skills/lum-e
 .config/opencode/skills/pad-e
 .config/opencode/skills/paw-e
 .config/opencode/skills/llm-wiki
+# Timestamped backups of the above (.bak.YYYYMMDDHHMMSS)
+.config/opencode/skills/*.bak.*
+.config/opencode/agent/*.bak.*
